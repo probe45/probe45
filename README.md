@@ -8,7 +8,7 @@ I design and build high-end home theater, audiovisual, and smart home systems �
 
 - **AV & smart home, professionally.** Client-facing home theater and AV project work at Best Buy, West Palm Beach. Dante Level 2, HDBaseT Masters, CEDIA CIT Pathway coursework complete; pursuing CEDIA IST and ISF display calibration.
 - **Systems, by hand.** 40+ years working with PCs, from the 1980s to a modern Windows workstation I specify, build, and tune myself.
-- **Starship, as the proving ground.** A persistent multi-agent system with its own message bridge, continuity contracts, adversarial verification discipline, and research programmes — designed, directed, and operated by me, built with the crew.
+- **Starship, as the proving ground.** A persistent multi-agent system with its own message bridge, continuity contracts, adversarial verification discipline, and research programmes — designed, directed, and operated by me, and coded by me together with the crew: I write code for Starship by hand, alongside the agents' work.
 
 ## Featured work
 
